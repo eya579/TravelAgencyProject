@@ -1,0 +1,21 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://travel.com/soap" xmlns:tns="http://travel.com/soap" elementFormDefault="qualified">
+    <!-- Requête -->
+    <xs:element name="getFlightRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="destination" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Réponse -->
+    <xs:element name="getFlightResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="flightName" type="xs:string"/>
+                <xs:element name="price" type="xs:double"/>
+                <xs:element name="date" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
